@@ -13,3 +13,9 @@ $RECYCLE.BIN/
 *.tmp
 *.temp
 *.log
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.better-webdev-backups/

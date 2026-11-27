@@ -1,0 +1,575 @@
+{
+  "audited_at": "2026-11-27T16:56:13.629786+00:00",
+  "metrics": {
+    "total_entries_found": 493,
+    "total_unique_components": 451,
+    "total_duplicates": 42,
+    "total_active": 442,
+    "total_installed_inactive": 9,
+    "total_backupable": 449,
+    "total_upstream_reference_only": 2,
+    "total_inaccessible_or_error": 5
+  },
+  "inaccessible_sources": [
+    {
+      "path": "${AGENT_CONFIG_DIR}\\references",
+      "reason": "[WinError 5] Access is denied: 'C:\\\\Users\\\\epann\\\\.gemini\\\\config\\\\references'"
+    },
+    {
+      "path": "${AGENT_CONFIG_DIR}\\config.json",
+      "reason": "[Errno 13] Permission denied: 'C:\\\\Users\\\\epann\\\\.gemini\\\\config\\\\config.json'"
+    },
+    {
+      "path": "${AGENT_CONFIG_DIR}\\mcp_config.json",
+      "reason": "[Errno 13] Permission denied: 'C:\\\\Users\\\\epann\\\\.gemini\\\\config\\\\mcp_config.json'"
+    },
+    {
+      "path": "${AGENT_CONFIG_DIR}\\import_manifest.json",
+      "reason": "[Errno 13] Permission denied: 'C:\\\\Users\\\\epann\\\\.gemini\\\\config\\\\import_manifest.json'"
+    },
+    {
+      "path": "${AGENT_CONFIG_DIR}\\node_modules",
+      "reason": "[WinError 5] Access is denied: 'C:\\\\Users\\\\epann\\\\.gemini\\\\config\\\\node_modules'"
+    }
+  ],
+  "duplicates": [
+    {
+      "name": "hyperframes",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\skills\\hyperframes",
+      "canonical_source": "${HOME}\\.gemini\\skills\\hyperframes",
+      "identical_content": true,
+      "sha256": "6364358f2199402ffe8c893202b1e38e149d55a6c214f15cffdc24bd5849e97a"
+    },
+    {
+      "name": "hyperframes-cli",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\skills\\hyperframes-cli",
+      "canonical_source": "${HOME}\\.gemini\\skills\\hyperframes-cli",
+      "identical_content": true,
+      "sha256": "340d3573603dedd3bb183a620175cf5c1d4eff2bf5437ef53893d104c791bef8"
+    },
+    {
+      "name": "hyperframes-registry",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\skills\\hyperframes-registry",
+      "canonical_source": "${HOME}\\.gemini\\skills\\hyperframes-registry",
+      "identical_content": true,
+      "sha256": "ae7f2cef9580ca387da55d0021a9a0bedf41d087077065b50cd047d13c82a5ef"
+    },
+    {
+      "name": "media-use",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\skills\\media-use",
+      "canonical_source": "${HOME}\\.gemini\\skills\\media-use",
+      "identical_content": true,
+      "sha256": "0b4c717bc1eda8312e40cacd76f751ed5d94138f778562e9248230fe567e9967"
+    },
+    {
+      "name": "reverse-any-video",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\skills\\reverse-any-video",
+      "canonical_source": "${HOME}\\.gemini\\skills\\reverse-any-video",
+      "identical_content": true,
+      "sha256": "3441813835a9bc499bb8f30bf7f73e5e59bed6e163d982c942a2ccd5c9ea2aaf"
+    },
+    {
+      "name": "style-sampling",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\skills\\style-sampling",
+      "canonical_source": "${HOME}\\.gemini\\skills\\style-sampling",
+      "identical_content": true,
+      "sha256": "41a9bb6ca1db6f606fffd424b706a060eedad6780e00c0b26407a8410d37b9ad"
+    },
+    {
+      "name": "hyperframes",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\skills\\hyperframes",
+      "canonical_source": "${HOME}\\.gemini\\skills\\hyperframes",
+      "identical_content": true,
+      "sha256": "6364358f2199402ffe8c893202b1e38e149d55a6c214f15cffdc24bd5849e97a"
+    },
+    {
+      "name": "hyperframes-cli",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\skills\\hyperframes-cli",
+      "canonical_source": "${HOME}\\.gemini\\skills\\hyperframes-cli",
+      "identical_content": true,
+      "sha256": "340d3573603dedd3bb183a620175cf5c1d4eff2bf5437ef53893d104c791bef8"
+    },
+    {
+      "name": "hyperframes-registry",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\skills\\hyperframes-registry",
+      "canonical_source": "${HOME}\\.gemini\\skills\\hyperframes-registry",
+      "identical_content": true,
+      "sha256": "ae7f2cef9580ca387da55d0021a9a0bedf41d087077065b50cd047d13c82a5ef"
+    },
+    {
+      "name": "media-use",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\skills\\media-use",
+      "canonical_source": "${HOME}\\.gemini\\skills\\media-use",
+      "identical_content": true,
+      "sha256": "0b4c717bc1eda8312e40cacd76f751ed5d94138f778562e9248230fe567e9967"
+    },
+    {
+      "name": "reverse-any-video",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\skills\\reverse-any-video",
+      "canonical_source": "${HOME}\\.gemini\\skills\\reverse-any-video",
+      "identical_content": true,
+      "sha256": "3441813835a9bc499bb8f30bf7f73e5e59bed6e163d982c942a2ccd5c9ea2aaf"
+    },
+    {
+      "name": "style-sampling",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\skills\\style-sampling",
+      "canonical_source": "${HOME}\\.gemini\\skills\\style-sampling",
+      "identical_content": true,
+      "sha256": "41a9bb6ca1db6f606fffd424b706a060eedad6780e00c0b26407a8410d37b9ad"
+    },
+    {
+      "name": "agy-customizations",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\agy-customizations",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\agy-customizations",
+      "identical_content": true,
+      "sha256": "ffc5d044ee76422a5af02a65d2c01965390179b8440487d6edfc17641c036498"
+    },
+    {
+      "name": "antigravity-guide",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\antigravity_guide",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide",
+      "identical_content": true,
+      "sha256": "3703dbe9c1ecb21f42e87681ca875ba6839b0d8e083de317841c28c507eeb75d"
+    },
+    {
+      "name": "automation",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\automation",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\automation",
+      "identical_content": true,
+      "sha256": "3a073c728c904a3a90f2542fcf4160e7d7435b83aae1e8407e7937f83f5ec92c"
+    },
+    {
+      "name": "conversations",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\conversations",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\conversations",
+      "identical_content": true,
+      "sha256": "05e7539d7b4e712b3ba823c23a958abd255f0c9aa4ae12582271c128a4a939e5"
+    },
+    {
+      "name": "generative_ui",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\generative_ui",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\generative_ui",
+      "identical_content": true,
+      "sha256": "e4eab748854466a6d41de757a9a8a780c9dd9812f1b1190cb91f55f683c339d1"
+    },
+    {
+      "name": "mcp-app-development",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\mcp-app-development",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\mcp-app-development",
+      "identical_content": true,
+      "sha256": "d15a11af84015ba600652c973bbd3586cd45dad6b2f69c39185ec31ed9de0ecf"
+    },
+    {
+      "name": "migrate-agent-settings",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\migrate-agent-settings",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\migrate-agent-settings",
+      "identical_content": true,
+      "sha256": "a9d3c25ddb1ccdcfb0222e65f400f72f6d16ece71a7ecdfe0880ec63fc6c2a94"
+    },
+    {
+      "name": "migrate-workflows",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\migrate-workflows",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\migrate-workflows",
+      "identical_content": true,
+      "sha256": "177a7a818f1e972dd4758333ba3bfcffbaaa8134eb9f0b8786b65b65ce94b597"
+    },
+    {
+      "name": "swarm",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\native_swarm",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\native_swarm",
+      "identical_content": true,
+      "sha256": "c0faed663041aa2376ae6a1d13a23cf8b551fb4b35cb626d7522dc45e9fde135"
+    },
+    {
+      "name": "permissioned-github",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\permissioned-github",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\permissioned-github",
+      "identical_content": true,
+      "sha256": "03597a67f1b6f52a7c99b7608facffb0cb170aa7043f2929615efbaa08dd2192"
+    },
+    {
+      "name": "plugin",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\plugin",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\plugin",
+      "identical_content": true,
+      "sha256": "b3f70bbf3b81389971a2d93b0c01bef8561c1b3c9d342e72441af21a7a164667"
+    },
+    {
+      "name": "run-workflow",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\run-workflow",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\run-workflow",
+      "identical_content": true,
+      "sha256": "2597c08b5aa9535d878741790aa974f6993fc42e53c7cc15f3af588dca111882"
+    },
+    {
+      "name": "swarm_monitor",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\swarm_monitor",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\swarm_monitor",
+      "identical_content": true,
+      "sha256": "a3f6f0548948be3b92cd12f538660a408406f06f5853ae3a93e45093a041996b"
+    },
+    {
+      "name": "swarm_narrator",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\swarm_narrator",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\swarm_narrator",
+      "identical_content": true,
+      "sha256": "02b966a50ff1a0946de994d3c560592a2c2fd62bd78eb7dd2698fbf25af94c12"
+    },
+    {
+      "name": "swarm_pane",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\swarm_pane",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\swarm_pane",
+      "identical_content": true,
+      "sha256": "4771bd987ccd1f9674f7bd3493fe6b2d0870031f1af6074d3a458f7c5edc3d89"
+    },
+    {
+      "name": "ui-plugin-navigation",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\skills\\ui-plugin-navigation",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\ui-plugin-navigation",
+      "identical_content": true,
+      "sha256": "87cdaf0252982a09c5fa8bc466f399121e261e7e6f72a097e1e52b2a698fae97"
+    },
+    {
+      "name": "builtin-swarm",
+      "type": "plugin",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-cli\\builtin\\plugins\\swarm",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\plugins\\swarm",
+      "identical_content": true,
+      "sha256": "ae830b7e729d3debceae87347a1ceda1a0e03474dc1133de780e63f605a156c7"
+    },
+    {
+      "name": "agy-customizations",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-ide\\builtin\\skills\\agy-customizations",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\agy-customizations",
+      "identical_content": false,
+      "sha256": "6409f27f772faffacf91587348cbe44003248f6b667edbdd46805d525ad38a81"
+    },
+    {
+      "name": "antigravity-guide",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-ide\\builtin\\skills\\antigravity_guide",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide",
+      "identical_content": false,
+      "sha256": "218eefe0ad956a49cf447d189e0980f0debd0b625f9fee1cfe3efbaf6c2e157a"
+    },
+    {
+      "name": "permissioned-github",
+      "type": "skill",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-ide\\builtin\\skills\\permissioned-github",
+      "canonical_source": "${HOME}\\.gemini\\antigravity\\builtin\\skills\\permissioned-github",
+      "identical_content": false,
+      "sha256": "b97a0270c7979fb7c5018285ba84979ddd9975a3b90677c2d768d440dd1a3ac6"
+    },
+    {
+      "name": "altium",
+      "type": "mcp_server",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\mcp\\altium",
+      "canonical_source": "${HOME}\\.gemini\\antigravity-cli\\mcp\\altium",
+      "identical_content": true,
+      "sha256": "3f924229580819ccdb3563750ec281a04b7ef39cae6064c7f44c4647a0f18e9f"
+    },
+    {
+      "name": "desktop-touch",
+      "type": "mcp_server",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\mcp\\desktop-touch",
+      "canonical_source": "${HOME}\\.gemini\\antigravity-cli\\mcp\\desktop-touch",
+      "identical_content": true,
+      "sha256": "356342e9cb8f87afc3fcd598a94ebdf535dca13bc145d45d87a58a0fa8915c62"
+    },
+    {
+      "name": "playwright",
+      "type": "mcp_server",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\mcp\\playwright",
+      "canonical_source": "${HOME}\\.gemini\\antigravity-cli\\mcp\\playwright",
+      "identical_content": true,
+      "sha256": "69964c6b9ccd620adb4d1409776d3f961a5dbdd979fd42137f33e887419d9141"
+    },
+    {
+      "name": "pomerado",
+      "type": "mcp_server",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\mcp\\pomerado",
+      "canonical_source": "${HOME}\\.gemini\\antigravity-cli\\mcp\\pomerado",
+      "identical_content": true,
+      "sha256": "01a986846b9c8781f837224ebb811753a07711f545ed6848840b2dccf723ec9e"
+    },
+    {
+      "name": "rea",
+      "type": "mcp_server",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\mcp\\rea",
+      "canonical_source": "${HOME}\\.gemini\\antigravity-cli\\mcp\\rea",
+      "identical_content": true,
+      "sha256": "8ee124c82673c6a5e3ce023246d1ed476b3b835c25e42ba0752aab300ec8a182"
+    },
+    {
+      "name": "shadcn",
+      "type": "mcp_server",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\mcp\\shadcn",
+      "canonical_source": "${HOME}\\.gemini\\antigravity-cli\\mcp\\shadcn",
+      "identical_content": true,
+      "sha256": "3ffac9d9e4e16e63c21784217fdc0345832022f82e90d05aa7d3d18cc834dd58"
+    },
+    {
+      "name": "supabase",
+      "type": "mcp_server",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\mcp\\supabase",
+      "canonical_source": "${HOME}\\.gemini\\antigravity-cli\\mcp\\supabase",
+      "identical_content": true,
+      "sha256": "83221d3df3c2404a40ff3252bcbd1b0c6ef82fcef03772049738e5266bd272a5"
+    },
+    {
+      "name": "vercel",
+      "type": "mcp_server",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\mcp\\vercel",
+      "canonical_source": "${HOME}\\.gemini\\antigravity-cli\\mcp\\vercel",
+      "identical_content": true,
+      "sha256": "c6d4761c68930e260998d485775eff140f1e417d5ad5c084f6e7b32c8628e883"
+    },
+    {
+      "name": "vm205-remote",
+      "type": "mcp_server",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity\\mcp\\vm205-remote",
+      "canonical_source": "${HOME}\\.gemini\\antigravity-cli\\mcp\\vm205-remote",
+      "identical_content": true,
+      "sha256": "0675769dde113518f2a4bd36eee11c2e4499026943fb2c43427c43ec003c9cd6"
+    },
+    {
+      "name": "rea",
+      "type": "mcp_server",
+      "duplicate_source": "${HOME}\\.gemini\\antigravity-ide\\mcp\\rea",
+      "canonical_source": "${HOME}\\.gemini\\antigravity-cli\\mcp\\rea",
+      "identical_content": true,
+      "sha256": "8ee124c82673c6a5e3ce023246d1ed476b3b835c25e42ba0752aab300ec8a182"
+    }
+  ],
+  "secret_findings_redacted": [
+    {
+      "type": "Generic Secret Assignment",
+      "file": "SKILL.md",
+      "snippet": "apiKey: \"sk-***REDACTED***"
+    },
+    {
+      "type": "Private Key Block",
+      "file": "SKILL.md",
+      "snippet": "-----BEGIN R***REDACTED***"
+    },
+    {
+      "type": "Private Key Block",
+      "file": "SKILL.md",
+      "snippet": "-----BEGIN E***REDACTED***"
+    },
+    {
+      "type": "Private Key Block",
+      "file": "SKILL.md",
+      "snippet": "-----BEGIN P***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "SKILL.md",
+      "snippet": "API_KEY=\"you***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "gemini-pipeline.test.mjs",
+      "snippet": "access_token***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "gemini-tts.test.mjs",
+      "snippet": "API_KEY = \"t***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "gemini-tts.test.mjs",
+      "snippet": "API_KEY = \"t***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "heygen.test.mjs",
+      "snippet": "api_key: \"sa***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "heygen.test.mjs",
+      "snippet": "api_key: \"sa***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "heygen.test.mjs",
+      "snippet": "api_key: \"sa***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "heygen.test.mjs",
+      "snippet": "api_key: \"sa***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "heygen.test.mjs",
+      "snippet": "api_key: \"sa***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "heygen.test.mjs",
+      "snippet": "api_key: \"ot***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "heygen.test.mjs",
+      "snippet": "API_KEY = \"h***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "heygen.test.mjs",
+      "snippet": "API_KEY = \"g***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "heygen.test.mjs",
+      "snippet": "API_KEY = \"g***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "telemetry.mjs",
+      "snippet": "API_KEY = \"p***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "README.md",
+      "snippet": "API_KEY=\"you***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "auth_session.py",
+      "snippet": "API_KEY = \"B***REDACTED***"
+    },
+    {
+      "type": "AWS Access Key",
+      "file": "app.py",
+      "snippet": "AKIAIOSFODNN***REDACTED***"
+    },
+    {
+      "type": "AWS Access Key",
+      "file": "TUTORIAL.md",
+      "snippet": "AKIAIOSFODNN***REDACTED***"
+    },
+    {
+      "type": "Private Key Block",
+      "file": "payloads.md",
+      "snippet": "-----BEGIN O***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "SKILL.md",
+      "snippet": "API_KEY=\"you***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "SKILL.md",
+      "snippet": "API_KEY=\"you***REDACTED***"
+    },
+    {
+      "type": "OpenAI/Anthropic/Stripe Key",
+      "file": "test_bughunter_mcp.py",
+      "snippet": "sk-abcdefghi***REDACTED***"
+    },
+    {
+      "type": "OpenAI/Anthropic/Stripe Key",
+      "file": "test_bughunter_mcp.py",
+      "snippet": "sk-abcdefghi***REDACTED***"
+    },
+    {
+      "type": "OpenAI/Anthropic/Stripe Key",
+      "file": "test_exploit_command_gate.py",
+      "snippet": "sk-should-no***REDACTED***"
+    },
+    {
+      "type": "OpenAI/Anthropic/Stripe Key",
+      "file": "test_redaction.py",
+      "snippet": "sk-abcdefghi***REDACTED***"
+    },
+    {
+      "type": "Private Key Block",
+      "file": "test_redaction.py",
+      "snippet": "-----BEGIN P***REDACTED***"
+    },
+    {
+      "type": "Bearer/JWT Token",
+      "file": "test_redaction.py",
+      "snippet": "eyJhbGciOiJu***REDACTED***"
+    },
+    {
+      "type": "AWS Access Key",
+      "file": "vuln_target.py",
+      "snippet": "AKIAIOSFODNN***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "08-ai-tools.md",
+      "snippet": "password: \"t***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "08-ai-tools.md",
+      "snippet": "password: \"t***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "08-ai-tools.md",
+      "snippet": "password: \"v***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "08-ai-tools.md",
+      "snippet": "API_KEY=\"you***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "backlinks_auth.py",
+      "snippet": "API_KEY=\"moz***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "backlinks_auth.py",
+      "snippet": "API_KEY=\"you***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "backlinks_auth.py",
+      "snippet": "API_KEY=\"opr***REDACTED***"
+    },
+    {
+      "type": "Generic Secret Assignment",
+      "file": "test_keywordseverywhere_api.py",
+      "snippet": "api_key=\"opr***REDACTED***"
+    }
+  ]
+}
