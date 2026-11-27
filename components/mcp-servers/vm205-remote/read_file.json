@@ -1,0 +1,1 @@
+{"name":"read_file","description":"Baca isi file teks (maks 64 KB) di folder kerja VM 205.","parameters":{"additionalProperties":false,"properties":{"max_lines":{"default":300,"maximum":1000,"minimum":1,"type":"integer"},"path":{"description":"Path file absolut","type":"string"}},"required":["path"],"type":"object"}}

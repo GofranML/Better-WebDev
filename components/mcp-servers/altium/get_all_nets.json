@@ -1,0 +1,1 @@
+{"name":"get_all_nets","description":"\n    Return every unique net name in the active PCB document.\n\n    Returns\n    -------\n    str :\n        A JSON array of net names, e.g. [\"GND\", \"VCC33\", \"USB_D+\", ...]\n    ","parameters":{"properties":{},"title":"get_all_netsArguments","type":"object"}}

@@ -1,0 +1,1 @@
+{"name":"get_selected_components_coordinates","description":"\n    Get coordinates and positioning information for selected components in Altium layout\n    \n    Returns:\n        str: JSON array with positioning data (designator, x, y, rotation, width, height)\n    ","parameters":{"properties":{},"title":"get_selected_components_coordinatesArguments","type":"object"}}

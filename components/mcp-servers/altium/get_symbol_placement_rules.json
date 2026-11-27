@@ -1,0 +1,1 @@
+{"name":"get_symbol_placement_rules","description":"\n    Get schematic symbol placement rules from a local configuration file\n    \n    Returns:\n        str: JSON object with rules for placing pins on schematic symbols\n    ","parameters":{"properties":{},"title":"get_symbol_placement_rulesArguments","type":"object"}}

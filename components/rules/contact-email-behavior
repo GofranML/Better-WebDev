@@ -1,0 +1,25 @@
+---
+trigger: always_on
+description: "Pola interaksi cerdas tautan email pada bagian kontak (Contact Section): Desktop membuka web Gmail di tab baru, Mobile membuka aplikasi mail bawaan via mailto, dengan tampilan minimalis tanpa tombol tambahan."
+---
+
+# Standar Interaksi Kontak Email (Contact Email Pattern)
+
+Aturan ini wajib diterapkan setiap kali membangun atau memodifikasi bagian kontak (Contact Section) yang memuat alamat email (khususnya alamat Gmail):
+
+1. **Tampilan Bersih & Minimalis**:
+   - Baris kontak email harus rapi dan selaras dengan tautan kontak lainnya (seperti WhatsApp dan LinkedIn).
+   - Jangan menambahkan tombol tambahan yang mengotori layout (seperti tombol "Salin" atau "Aplikasi Mail") kecuali diminta secara eksplisit oleh pengguna.
+
+2. **Perbedaan Perilaku Cerdas (Desktop vs Mobile)**:
+   - **Pengguna Desktop (PC / Laptop)**:
+     - Jangan hanya mengandalkan protokol `mailto:` karena di Windows/macOS/Linux banyak pengguna tidak memiliki aplikasi email desktop lokal yang terkonfigurasi, yang menyebabkan klik tidak merespon (silent drop).
+     - Klik pada alamat email di desktop harus langsung membuka tab baru ke halaman web Gmail komposer:
+       `https://mail.google.com/mail/?view=cm&fs=1&to=<email>`
+       dengan atribut `target="_blank"` dan `rel="noopener noreferrer"`.
+   - **Pengguna Mobile (Android & iPhone / iPad)**:
+     - Smartphone sudah memiliki aplikasi Gmail atau Apple Mail bawaan di sistem operasinya.
+     - Klik pada email di mobile harus memicu protokol `mailto:<email>` sehingga langsung membuka aplikasi email bawaan di smartphone pengguna.
+
+3. **Deteksi Perangkat**:
+   - Gunakan deteksi User Agent / touch points yang aman di sisi klien (setelah hidrasi atau di dalam event handler) untuk membedakan mobile vs desktop tanpa memicu hydration mismatch.

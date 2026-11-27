@@ -1,0 +1,1 @@
+{"name":"get_all_component_property_names","description":"\n    Get all available component property names (JSON keys) from all components\n    \n    Returns:\n        str: JSON array with all unique property names\n    ","parameters":{"properties":{},"title":"get_all_component_property_namesArguments","type":"object"}}

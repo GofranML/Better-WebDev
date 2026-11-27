@@ -1,0 +1,1 @@
+{"name":"get_pcb_layers","description":"\n    Get detailed information about all layers in the current Altium PCB\n    \n    Returns:\n        str: JSON object with detailed layer information including copper layers, \n             mechanical layers, and special layers with their properties\n    ","parameters":{"properties":{},"title":"get_pcb_layersArguments","type":"object"}}

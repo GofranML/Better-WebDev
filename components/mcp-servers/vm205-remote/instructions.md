@@ -1,0 +1,1 @@
+VM 205 Remote MCP Server (DMZ Isolated). Gunakan system_status, service_control, read_logs, list_files, read_file, write_file, run_safe_command (atau run_shell jika Full Mode aktif).

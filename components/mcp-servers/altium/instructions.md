@@ -1,0 +1,1 @@
+Altium integration through the Model Context Protocol

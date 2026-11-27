@@ -1,0 +1,1 @@
+{"name":"get_server_status","description":"Get the current status of the Altium MCP server","parameters":{"properties":{},"title":"get_server_statusArguments","type":"object"}}

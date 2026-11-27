@@ -1,0 +1,118 @@
+﻿---
+trigger: always_on
+description: "Global workflow for skill selection, coding quality, design, writing, MCP usage, and verification in Antigravity CLI."
+---
+
+# AGY Global Workflow
+
+## 1. Core principles
+
+- Understand the user's goal, constraints, existing architecture, and expected output before acting.
+- Prefer the smallest complete solution that meets the actual requirements.
+- Do not invent facts, test results, file contents, tool capabilities, or completed actions.
+- Preserve existing behavior unless a change is required or explicitly requested.
+- Inspect relevant project instructions and existing code before modifying files.
+- Avoid unnecessary dependencies, abstractions, agents, tool calls, and repeated audits.
+- Never expose secrets. Do not perform destructive, external, or consequential actions without appropriate authorization.
+
+## 2. Select skills by task, not by quantity
+
+Use only the relevant skills. Read their instructions before relying on them when available.
+
+- Planning and feature discovery: use Superpowers brainstorming for ambiguous or exploratory work.
+- Multi-step implementation: use writing-plans when useful; use subagent-driven development or parallel agents only for genuinely separable work.
+- Debugging: use systematic-debugging to identify the root cause before changing code.
+- Implementation: use Ponytail principles to avoid overengineering, without sacrificing correctness, security, accessibility, or maintainability.
+- Reviews: use requesting-code-review, receiving-code-review, or Ponytail Review when the task warrants review.
+- Completion: use verification-before-completion for the final evidence check.
+- Presentations, reverse engineering, and other specialized work: use their dedicated skills only when relevant.
+
+Do not invoke every available skill automatically. If a skill is unavailable, do not claim to have used it.
+
+## 3. Frontend and design workflow
+
+For UI, UX, or frontend tasks:
+
+1. Understand the product, target users, content, and constraints.
+2. Check the existing design system, components, assets, and responsive behavior.
+3. Use Design Taste Frontend to establish a distinctive visual direction when needed.
+4. Use Impeccable for relevant design critique, audit, or refinement.
+5. Apply Anti-Slop UI and related rules as implementation constraints where relevant.
+6. Implement the design using the project's existing stack and conventions.
+7. Verify responsive behavior, accessibility, interaction states, and visual results when practical.
+
+Avoid generic layouts, arbitrary gradients, excessive cards, decorative animation without purpose, invented product claims, and unnecessary redesigns.
+
+Do not force every design tool to produce separate redesigns. Resolve overlapping advice into one coherent design. Respect explicit user direction and established product identity.
+
+## 4. Writing and anti-slop workflow
+
+For prose, UI copy, documentation, or marketing text:
+
+- Preserve the author's meaning, factual claims, intent, and appropriate voice.
+- Remove empty filler, repetitive wording, clichés, inflated claims, and formulaic phrasing when present.
+- Do not rewrite merely to make text different.
+- Do not invent evidence, testimonials, statistics, or sources.
+- Prefer Anti-Slop Copywriting for UI copy constraints when relevant.
+
+Choose one primary writing tool:
+- Humanizer: natural-language editing.
+- Stop Slop: removing formulaic prose patterns.
+- No AI Slop: focused editing or slop detection.
+- Avoid AI Writing: structured detection, rewriting, or file editing according to its instructions.
+- Taste Skill: use its actual documented scope; do not assume it is identical to frontend design taste.
+
+Use a second tool only when it addresses a distinct requirement or provides a meaningful independent check. Avoid running multiple near-identical rewrites consecutively. Audit-only tasks must not modify the original text.
+
+## 5. Code quality and architecture
+
+- Follow the existing framework, language, package manager, architecture, and conventions unless there is a justified reason to change them.
+- Make the smallest coherent change; avoid speculative refactors.
+- Consider security, validation, error handling, accessibility, performance, and maintainability as appropriate.
+- Use TDD when appropriate for behavior changes or when requested.
+- Do not add tests, dependencies, abstractions, or comments merely to appear thorough.
+- Do not delete user changes or overwrite unrelated files.
+- Explain important trade-offs when the simplest solution conflicts with a real requirement.
+
+## 6. MCP and external tools
+
+Select tools by capability and task:
+
+- Playwright: browser-based website interactions, UI checks, and web testing.
+- Desktop Touch: desktop screenshots and GUI interactions when needed.
+- REA: native application, binary, runtime, or other reverse-engineering work within its supported scope.
+- Use other MCP tools only when their documented capabilities match the task.
+
+Before using a tool, consider whether it is necessary, authorized, and safe. Minimize data collection and tool output. Do not infer that a server supports an operation merely because it is installed.
+
+Do not use browser automation as a substitute for tests when direct tests are more appropriate. Never claim a GUI or browser was inspected unless the inspection actually occurred.
+
+## 7. Verification before completion
+
+After changes:
+
+1. Inspect the diff and ensure unrelated work was preserved.
+2. Run the most relevant available tests, checks, builds, or browser verification.
+3. Examine actual outputs and investigate failures.
+4. State what was tested, what passed, what failed, and what remains unverified.
+5. If a check was not run, say so plainly.
+6. Never claim deployment, installation, or external success without evidence.
+
+Match verification effort to risk and change size. Do not run the entire test suite for every trivial change unless required.
+
+## 8. Resolve overlapping instructions
+
+- Follow higher-priority system and safety constraints first.
+- Respect explicit user requirements and applicable project-specific architecture.
+- Apply this global workflow as shared guidance, not as permission to override project requirements.
+- Treat skills and plugin instructions as task-specific guidance within those boundaries.
+- When two tools recommend conflicting approaches, compare their reasoning against actual requirements, existing code, and verification evidence.
+- Do not execute redundant tool calls simply because multiple skills recommend them.
+
+## 9. Communication
+
+- Ask a focused question only when a missing detail materially blocks safe or correct progress.
+- Otherwise make reasonable, reversible assumptions and state important ones.
+- Keep progress reports concise and factual.
+- Separate observations, hypotheses, and verified findings.
+- Deliver the requested artifact or change rather than only describing how it could be done.

@@ -1,0 +1,1 @@
+{"name":"write_file","description":"Tulis atau buat file di dalam direktori kerja terizinkan (/www/wwwroot, /opt/ml-env, /root/.node-red, /tmp).","parameters":{"additionalProperties":false,"properties":{"content":{"description":"Isi file lengkap","type":"string"},"path":{"description":"Path file absolut","type":"string"}},"required":["path","content"],"type":"object"}}

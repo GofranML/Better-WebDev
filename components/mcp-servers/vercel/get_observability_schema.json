@@ -1,0 +1,1 @@
+{"name":"get_observability_schema","description":"Retrieve the available Vercel observability metrics and their query schemas. Use this to choose supported metrics and dimensions before running an observability query.","parameters":{"$schema":"https://json-schema.org/draft/2020-12/schema","properties":{},"type":"object"}}

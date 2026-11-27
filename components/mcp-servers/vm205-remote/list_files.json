@@ -1,0 +1,1 @@
+{"name":"list_files","description":"Daftar isi direktori di VM 205 (default terbatas di /www/wwwroot, /opt/ml-env, /root/.node-red, /tmp pada Safe Mode).","parameters":{"additionalProperties":false,"properties":{"path":{"default":"/www/wwwroot","description":"Path direktori absolut","type":"string"}},"type":"object"}}

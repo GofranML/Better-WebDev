@@ -1,0 +1,1 @@
+{"name":"system_status","description":"Cek status lengkap VM 205: hostname, uptime, CPU load, RAM, disk, dan status semua service (EMQX, Node-RED, Apache, MySQL, aaPanel, Cloudflared, Fail2ban).","parameters":{"additionalProperties":false,"properties":{},"type":"object"}}

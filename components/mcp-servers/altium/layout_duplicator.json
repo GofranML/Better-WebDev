@@ -1,0 +1,1 @@
+{"name":"layout_duplicator","description":"\n    First step of layout duplication. Selects source components and returns data to match with destination components.\n    \n    Returns:\n        str: JSON object with source and destination component data for matching\n    ","parameters":{"properties":{},"title":"layout_duplicatorArguments","type":"object"}}

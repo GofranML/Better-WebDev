@@ -1,0 +1,1 @@
+{"name":"get_all_designators","description":"\n    Get all component designators from the current Altium board\n    \n    Returns:\n        str: JSON array of all component designators on the current board\n    ","parameters":{"properties":{},"title":"get_all_designatorsArguments","type":"object"}}

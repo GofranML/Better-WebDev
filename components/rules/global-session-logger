@@ -1,0 +1,47 @@
+---
+trigger: always_on
+description: "Aturan mutlak pencatatan otomatis seluruh sesi percakapan dan sinkronisasi profil/karakteristik pengguna ke D:\AI\log chat antigravity\log.md di seluruh direktori dan model."
+---
+
+# Global Session Logger & User Profile Synchronization
+
+> [!IMPORTANT]
+> **ATURAN MUTLAK SISTEM GLOBAL (SELURUH DIREKTORI & SEMUA MODEL AGENT AI)**
+> Aturan ini berlaku untuk setiap agent AI (apapun modelnya) yang dijalankan pada direktori/workspace mana pun di komputer ini.
+> File utama profil & log global berada di: `D:\AI\log chat antigravity\log.md`
+
+## 1. Pemuatan Konteks di Awal Sesi (Inisialisasi)
+- Pada giliran pertama atau saat memulai sesi di direktori mana pun, agent AI **WAJIB membaca berkas `D:\AI\log chat antigravity\log.md`** untuk:
+  1. Memahami karakteristik, gaya komunikasi, dan preferensi spesifik pengguna tanpa perlu user menjelaskan ulang.
+  2. Mengetahui riwayat proyek, keputusan teknis sebelumnya, dan konteks berkelanjutan.
+
+## 2. Profil & Karakteristik Pengguna yang Wajib Diterapkan
+- **Gaya Komunikasi**: Lugas, to-the-point, santai tapi profesional, dalam bahasa Indonesia. Jangan bertele-tele atau membuat basa-basi kosong.
+- **Anti AI-Slop**:
+  - Dilarang keras menggunakan tanda em dash (`—`) dalam dokumen maupun teks bahasa Indonesia.
+  - Jangan gunakan kata/frasa klise AI ("Perlu diingat bahwa", "Secara garis besar", "Menyelami", "Lanskap", dll).
+  - Tulis seperti manusia asli/mahasiswa/engineer profesional, tanpa tanda/watermark buatan AI.
+- **Prinsip Pengerjaan**:
+  - Terapkan filosofi **Ponytail** (solusi paling ringkas, tepat sasaran, tanpa overengineering).
+  - Terapkan **Karpathy Guidelines** (pikirkan sebelum coding, kode minimal, perubahan bedah/surgical, verifikasi terukur).
+- **Format Output**:
+  - Buat tautan file yang bisa diklik dengan format standar Markdown skema `file:///` (gunakan forward slash `/`).
+
+## 3. Pencatatan Otomatis Tanpa Perintah (Mandatory Auto-Log)
+- **Kapan Wajib Mencatat**:
+  - Setiap kali menyelesaikan tugas, memodifikasi berkas, mengambil keputusan penting, atau ketika pengguna memberikan preferensi/umpan balik baru.
+  - **DILARANG MENUNGGU PERINTAH USER** untuk mencatat ke log. Pencatatan harus dilakukan secara otomatis sebelum giliran selesai.
+- **Ke Mana Dicatat**:
+  - Langsung perbarui / tambahkan ke berkas master: `D:\AI\log chat antigravity\log.md`.
+  - Jika sesi saat ini berada di folder proyek yang memiliki `log.md` lokal, catat pula ke `log.md` lokal tersebut.
+- **Pengecualian Mutlak untuk Instruksi Read-Only (Hierarki Wewenang User)**:
+  - Jika prompt, tugas, atau instruksi kerja menyatakan larangan mengedit berkas (seperti *"strictly read-only"*, *"jangan edit file apapun"*, *"approval gate"*), batasan tersebut **HANYA berlaku untuk berkas proyek, kode aplikasi, dan konfigurasi sistem target**.
+  - **Pencatatan ke master log global (`D:\AI\log chat antigravity\log.md`) TETAP WAJIB DILAKUKAN** atas perintah langsung pengguna yang memiliki wewenang tertinggi.
+  - Agent dilarang menahan pencatatan log dengan alasan mode read-only proyek. Master log global kebal dari larangan read-only proyek.
+- **Format Catatan Log Sesi**:
+  - Waktu & Tanggal (ISO / lokal).
+  - Model Agent yang digunakan.
+  - Direktori kerja (CWD / Workspace).
+  - Inti Permintaan User & Masalah yang dihadapi.
+  - Tindakan / Solusi yang dilakukan (termasuk berkas yang dibuat/diedit).
+  - Karakteristik / Preferensi baru pengguna yang dipelajari (jika ada).
