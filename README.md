@@ -32,6 +32,7 @@ Standard AI agents often suffer from generic code patterns, over-engineering, cl
 ```text
 Better-WebDev/
 ├── README.md                                           # Primary repository documentation (this file)
+├── SKILLS_BY_CATEGORY.md                               # Categorized directory of all bundled skills
 ├── .gitignore                                          # Clean repository exclusions
 │
 ├── universal-agent-skills-toolkit-v1.0.1.zip           # Self-contained portable distribution archive (~43 MB)
